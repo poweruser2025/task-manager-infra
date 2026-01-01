@@ -1,0 +1,17 @@
+# Terraform local dirs
+.terraform/
+
+# State files
+terraform.tfstate
+terraform.tfstate.backup
+
+# Crash logs
+crash.log
+
+# Lock file
+.terraform.lock.hcl
+
+# Terraform binary / installers
+terraform
+terraform.zip
+*.zip
